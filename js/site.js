@@ -229,16 +229,37 @@
     }
     playerSetaD.addEventListener('click', function () { modo(true); });
     playerSetaE.addEventListener('click', function () { modo(false); });
+    // navegação entre os vídeos da mesma seção (setas redondas e teclado)
+    var navegacao = janela.querySelector('.player__nav');
+    var navAnt = janela.querySelector('.player__nav-seta--ant');
+    var navProx = janela.querySelector('.player__nav-seta--prox');
+    function irPara(passo) {
+      var todos = window.VIDEOS || [];
+      var irmaos = [];
+      todos.forEach(function (x, i) { if (x.categoria === atual.categoria) irmaos.push(i); });
+      if (irmaos.length < 2) return;
+      var pos = irmaos.indexOf(todos.indexOf(atual));
+      var alvo = irmaos[(pos + passo + irmaos.length) % irmaos.length];
+      mostrar(alvo);
+    }
+    navAnt.addEventListener('click', function () { irPara(-1); });
+    navProx.addEventListener('click', function () { irPara(1); });
     document.addEventListener('keydown', function (e) {
-      if (!janela.open || !atual || !(atual.frames && atual.frames.length)) return;
-      if (e.key === 'ArrowRight' && grade.hidden) modo(true);
-      else if (e.key === 'ArrowLeft' && !grade.hidden) modo(false);
+      if (!janela.open || !atual) return;
+      var tem = !!(atual.frames && atual.frames.length);
+      if (e.key === 'ArrowRight') {
+        if (tem && grade.hidden) modo(true); else irPara(1);
+      } else if (e.key === 'ArrowLeft') {
+        if (tem && !grade.hidden) modo(false); else irPara(-1);
+      }
     });
 
-    var abrir = function (botao) {
-      var v = window.VIDEOS[Number(botao.getAttribute('data-indice'))];
+    var mostrar = function (indice) {
+      var v = window.VIDEOS[indice];
       if (!v) return;
       atual = v;
+      var irmaos = window.VIDEOS.filter(function (x) { return x.categoria === v.categoria; });
+      navegacao.hidden = irmaos.length < 2;
       janela.style.setProperty('--r', v.proporcao);
       quadro.title = v.nome;
       texto(janela.querySelector('.player__titulo'), v.titulo);
@@ -260,9 +281,12 @@
         });
       }
       modo(false);
-      ultimo = botao;
-      janela.showModal();
+      if (!janela.open) janela.showModal();
       janela.scrollTop = 0;
+    };
+    var abrir = function (botao) {
+      ultimo = botao;
+      mostrar(Number(botao.getAttribute('data-indice')));
     };
 
     document.querySelectorAll('.video').forEach(function (b) {

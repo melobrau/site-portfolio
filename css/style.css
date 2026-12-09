@@ -814,3 +814,39 @@ a.contato__canal:focus-visible { outline: 3px solid var(--escuro); outline-offse
   .secao__mais { margin: 24px 24px 32px; }
 }
 .secao__mais span, .pagina-topo .botao span { margin: 0 0.45em; }
+
+
+/* setas redondas do player: passam para o vídeo anterior/próximo da mesma seção */
+.player__janela { position: relative; }
+.player__nav { position: absolute; left: -104px; right: -104px; bottom: 8px; display: flex; justify-content: space-between; pointer-events: none; z-index: 3; }
+.player__nav[hidden] { display: none; }
+.player__nav-seta {
+  pointer-events: auto;
+  width: 72px;
+  height: 72px;
+  padding: 0;
+  border: 2px solid var(--creme);
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+.player__nav-seta::before {
+  content: '';
+  width: 16px;
+  height: 16px;
+  border: solid var(--creme);
+  border-width: 3px 3px 0 0;
+}
+.player__nav-seta--ant::before { transform: translateX(4px) rotate(-135deg); }
+.player__nav-seta--prox::before { transform: translateX(-4px) rotate(45deg); }
+.player__nav-seta:hover { background: var(--amarelo); border-color: var(--amarelo); }
+.player__nav-seta:hover::before { border-color: var(--escuro); }
+.player__nav-seta:focus-visible { outline: 3px solid var(--azul); outline-offset: 3px; }
+@media (max-width: 1000px) {
+  .player__nav { left: 8px; right: 8px; top: 50%; bottom: auto; transform: translateY(-50%); }
+  .player__nav-seta { width: 48px; height: 48px; background: rgba(33, 27, 0, 0.55); }
+  .player__nav-seta::before { width: 12px; height: 12px; }
+}
