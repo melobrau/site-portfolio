@@ -2,7 +2,8 @@
    VÍDEOS DA SEÇÃO "VÍDEO"
    É aqui que você edita os textos de cada vídeo. A página monta tudo a partir desta lista.
 
-   categoria  'video' (seção Vídeo), 'animacao' (seção Animação) ou 'misto' (Trabalhos mistos)
+   categoria  'video' (seção Vídeo), 'animacao' (seção Animação), 'misto' (Trabalhos mistos)
+              ou 'ia3d' (página própria Animações 3D com IA: animacoes-3d.html)
               (use 'oculto' para esconder um vídeo do site sem apagar)
    id         número do vídeo no Vimeo (o que vem depois de vimeo.com/)
    h          código do link privado (o que vem depois do número, quando o vídeo é oculto)
@@ -124,7 +125,7 @@ window.VIDEOS = [
     descricao: ''
   },
   {
-    categoria: 'animacao',
+    categoria: 'ia3d',
     id: '1243071339', h: 'e33cfa8a03', proporcao: 0.5625, duracao: '0:15',
     capa: 'assets/video/celerino-tchau.jpg',
     foco: '50% 45%',
@@ -135,7 +136,7 @@ window.VIDEOS = [
     ferramentas: 'Roteiro, storyboard, animação, edição e finalização: Mateus Melo. Quadros gerados com Gemini e Firefly, narração e voz com ElevenLabs, edição no CapCut.'
   },
   {
-    categoria: 'animacao',
+    categoria: 'ia3d',
     id: '1243073181', h: '59ea7821f3', proporcao: 0.5625, duracao: '0:33',
     capa: 'https://i.vimeocdn.com/video/2221495838-20197b294cd6e7ecdbd97dd27c939e7a5c711c279040925691cb85fb4f696466-d_1280',
     foco: '50% 10%',
@@ -146,7 +147,7 @@ window.VIDEOS = [
     ferramentas: 'Roteiro, storyboard, animação, edição e finalização. Quadros gerados com Gemini e Firefly, narração com ElevenLabs, edição no CapCut.'
   },
   {
-    categoria: 'animacao',
+    categoria: 'ia3d',
     id: '1243073182', h: '7a5475aa52', proporcao: 0.5625, duracao: '0:22',
     capa: 'https://i.vimeocdn.com/video/2221495762-9f39c8d7fc7aaec4fb6cccee5bc404af56d618f15a24bd51f547755faeddff0f-d_1280',
     foco: '50% 33%',

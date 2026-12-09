@@ -796,3 +796,21 @@ a.contato__canal:focus-visible { outline: 3px solid var(--escuro); outline-offse
   .sobre__foto img { object-position: 50% 30%; }
   .sobre__texto { padding: 32px 24px 40px; }
 }
+
+
+/* =========================================================
+   PÁGINA ANIMAÇÕES 3D COM IA + link "ver mais" nas seções
+   ========================================================= */
+.secao__mais { margin: 28px 24px 40px; }
+.pagina-topo { padding: 64px 32px 56px; display: flex; flex-direction: column; align-items: flex-start; gap: 18px; border-bottom: var(--linha); }
+.pagina-topo__rotulo { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--azul); }
+.pagina__titulo { margin: 0; font-size: clamp(26px, 4.6vw, 66px); }
+.pagina-topo__texto { margin: 0; max-width: 56ch; font-size: 18px; line-height: 1.55; opacity: 0.88; }
+.pagina-fim { padding: 56px 32px 72px; display: flex; flex-wrap: wrap; align-items: center; gap: 20px 32px; }
+.pagina-fim__texto { margin: 0; font-size: clamp(20px, 2.4vw, 32px); }
+@media (max-width: 600px) {
+  .pagina-topo { padding: 40px 24px; }
+  .pagina-fim { padding: 40px 24px 56px; }
+  .secao__mais { margin: 24px 24px 32px; }
+}
+.secao__mais span, .pagina-topo .botao span { margin: 0 0.45em; }

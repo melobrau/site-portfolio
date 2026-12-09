@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Animações 3D com IA | Mateus Melo</title>
+  <meta name="description" content="Animações 3D com personagens e cenários criados com inteligência artificial: roteiro, storyboard, animação, narração e edição por Mateus Melo.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/montserrat.css">
+  <link rel="stylesheet" href="css/milker.css">
+
+  <!-- Ícone da aba e compartilhamento (WhatsApp, Instagram, LinkedIn...)
+       IMPORTANTE: quando o site tiver endereço (ex.: https://mateusmelo.com.br/), troque
+       "assets/og/capa.jpg" abaixo pelo endereço completo (https://mateusmelo.com.br/assets/og/capa.jpg).
+       As redes só mostram a imagem quando o endereço é completo. -->
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#FCCE03">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Mateus Melo">
+  <meta property="og:title" content="Animações 3D com IA | Mateus Melo">
+  <meta property="og:description" content="Personagens e cenários em 3D criados com apoio de inteligência artificial. Portfólio de Mateus Melo.">
+  <meta property="og:image" content="assets/og/capa.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo de Mateus Melo sobre fundo amarelo">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Animações 3D com IA | Mateus Melo">
+  <meta name="twitter:description" content="Personagens e cenários em 3D criados com apoio de inteligência artificial. Portfólio de Mateus Melo.">
+  <meta name="twitter:image" content="assets/og/capa.jpg">
+</head>
+
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- 01 · CABEÇALHO E MENU -->
+  <header class="topo">
+    <a class="logo" href="index.html" aria-label="Mateus Melo, início">
+      <img src="assets/elementos/logo-melo-preta.png" alt="">
+    </a>
+
+    <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">
+      <span class="menu-botao__texto">Menu</span>
+    </button>
+
+    <nav id="menu" class="menu" aria-label="Principal">
+      <ul>
+        <li><a href="index.html#video">Vídeo</a></li>
+        <li><a href="index.html#animacao">Animação</a></li>
+        <li><a href="animacoes-3d.html" aria-current="page">3D com IA</a></li>
+        <li><a href="index.html#ilustracao">Ilustração</a></li>
+        <li><a href="index.html#mistos">Trabalhos mistos</a></li>
+        <li><a href="index.html#loja">Loja</a></li>
+        <li><a href="index.html#sobre">Sobre</a></li>
+        <li><a href="index.html#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 03 · LETREIRO (decorativo)
+       Temas: preto (padrão), azul, vermelho, branco.
+       Para testar sem mexer no código: abra o site com ?tema=azul no endereço. -->
+  <section class="letreiro" data-tema="preto" aria-hidden="true">
+    <div class="trilho"></div>
+  </section>
+
+  <main id="conteudo">
+
+    <!-- ANIMAÇÕES 3D COM IA
+         Os cartões vêm de js/videos.js (categoria 'ia3d'). Para trocar o texto de abertura, edite abaixo. -->
+    <section class="pagina-topo" aria-labelledby="ia3d-titulo">
+      <p class="pagina-topo__rotulo">Animação</p>
+      <h1 id="ia3d-titulo" class="pagina__titulo">Animações 3D com IA</h1>
+      <p class="pagina-topo__texto">Personagens e cenários em 3D criados com apoio de inteligência artificial. Eu assino o roteiro, o storyboard, a animação, a narração e a edição de cada peça.</p>
+      <a class="botao botao--vazado" href="index.html#animacao"><span aria-hidden="true">←</span> Voltar ao portfólio</a>
+    </section>
+
+    <section class="letreiro" data-tema="azul" aria-hidden="true">
+      <div class="trilho"></div>
+    </section>
+
+    <section id="ia3d" class="secao-video" aria-labelledby="ia3d-lista">
+      <h2 id="ia3d-lista" class="secao__rotulo">Trabalhos</h2>
+      <ul class="videos__lista" data-categoria="ia3d">
+      </ul>
+    </section>
+
+    <dialog id="player" class="player" aria-label="Player de vídeo">
+      <div class="player__palco">
+        <div class="player__lado player__lado--esq">
+          <h3 class="player__titulo"></h3>
+          <p class="player__subtitulo"></p>
+        </div>
+
+        <div class="player__janela">
+          <button class="player__fechar" type="button" aria-label="Fechar vídeo">Fechar ✕</button>
+          <div class="player__midia">
+            <div class="player__quadro"><iframe title="Vídeo" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+            <ul class="player__frames" hidden></ul>
+            <button class="carrossel__seta carrossel__seta--esq visor__seta player__seta" type="button" aria-label="Voltar ao vídeo" hidden></button>
+            <button class="carrossel__seta carrossel__seta--dir visor__seta player__seta" type="button" aria-label="Ver os frames" hidden></button>
+          </div>
+          <p class="player__nome"></p>
+        </div>
+
+        <div class="player__lado player__lado--dir">
+          <p class="player__descricao"></p>
+          <p class="player__ferramentas"></p>
+        </div>
+      </div>
+    </dialog>
+
+    <section class="letreiro" data-tema="vermelho" aria-hidden="true">
+      <div class="trilho"></div>
+    </section>
+
+    <section class="pagina-fim" aria-label="Contato">
+      <p class="pagina-fim__texto">Quer uma animação assim para a sua marca?</p>
+      <a class="botao botao--cheio" href="index.html#contato">Falar comigo</a>
+    </section>
+
+  </main>
+
+  <script src="js/videos.js"></script>
+  <script src="js/site.js"></script>
+</body>
+
+</html>

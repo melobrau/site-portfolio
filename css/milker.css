@@ -11,7 +11,7 @@
 }
 
 /* títulos */
-.apresentacao h1,
+.apresentacao h1, .pagina__titulo, .pagina-fim__texto,
 .area__nome,
 .player__titulo,
 .contato__titulo {
