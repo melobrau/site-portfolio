@@ -125,6 +125,26 @@ window.VIDEOS = [
     descricao: ''
   },
   {
+    categoria: 'animacao',
+    id: '1253968000', h: '5f5535347b', proporcao: 0.5625, duracao: '1:11',
+    capa: 'assets/video/simulador-helena.jpg',
+    foco: '50% 25%',
+    nome: 'Como simular · Simulador Helena',
+    titulo: 'Simulador Helena',
+    subtitulo: 'Motion explicativo - 2026',
+    descricao: 'Passo a passo animado de como simular quanto o precatório permite receber agora, feito para a Ativos Precatórios.'
+  },
+  {
+    categoria: 'animacao',
+    id: '1253968001', h: 'bea00bb228', proporcao: 0.5625, duracao: '0:26',
+    capa: 'assets/video/acordo-direto.jpg',
+    foco: '50% 38%',
+    nome: 'Acordo direto',
+    titulo: 'Acordo direto',
+    subtitulo: 'Motion explicativo - 2026',
+    descricao: 'Vídeo explicativo sobre o acordo direto: como receber antes e por que comparar os caminhos antes de decidir.'
+  },
+  {
     categoria: 'ia3d',
     id: '1243071339', h: 'e33cfa8a03', proporcao: 0.5625, duracao: '0:15',
     capa: 'assets/video/celerino-tchau.jpg',
