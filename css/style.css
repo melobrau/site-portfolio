@@ -850,3 +850,16 @@ a.contato__canal:focus-visible { outline: 3px solid var(--escuro); outline-offse
   .player__nav-seta { width: 48px; height: 48px; background: rgba(33, 27, 0, 0.55); }
   .player__nav-seta::before { width: 12px; height: 12px; }
 }
+
+/* itens desativados (atributo hidden) somem mesmo quando a classe define display */
+section[hidden], li[hidden] { display: none !important; }
+/* "Áreas de atuação" com 3 cartões (Trabalhos mistos desativado) */
+.areas__lista--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1100px) {
+  .areas__lista--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .areas__lista--3 li:nth-child(3) { grid-column: 1 / -1; }
+  .areas__lista--3 li:nth-child(3) .area__capa { aspect-ratio: 3 / 1; }
+}
+@media (max-width: 600px) {
+  .areas__lista--3 { grid-template-columns: 1fr; }
+}

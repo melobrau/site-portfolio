@@ -52,7 +52,7 @@
         <li><a href="#animacao">Motion</a></li>
         <li><a href="animacoes-3d.html">3D com IA</a></li>
         <li><a href="#ilustracao">Ilustração</a></li>
-        <li><a href="#mistos">Trabalhos mistos</a></li>
+        <li hidden><a href="#mistos">Trabalhos mistos</a></li><!-- DESATIVADO: tire o "hidden" para reativar -->
         <li><a href="#loja">Loja</a></li>
         <li><a href="#sobre">Sobre</a></li>
         <li><a href="#contato">Contato</a></li>
@@ -114,7 +114,7 @@
          troque <div class="area__capa"></div> por <img class="area__capa" src="..." alt=""> -->
     <section id="areas" class="areas" aria-labelledby="areas-titulo">
       <h2 id="areas-titulo" class="secao__rotulo">Áreas de atuação</h2>
-      <ul class="areas__lista">
+      <ul class="areas__lista areas__lista--3">
         <li>
           <a class="area area--azul" href="#video">
             <div class="area__capa" data-capa="video"></div>
@@ -142,7 +142,8 @@
             <span class="area__ver">Ver trabalhos <span aria-hidden="true">→</span></span>
           </a>
         </li>
-        <li>
+        <!-- TRABALHOS MISTOS DESATIVADO: tire o "hidden" deste cartão (e use class="areas__lista" sem "--3") para reativar -->
+        <li hidden>
           <a class="area area--escuro" href="#mistos">
             <div class="area__capa" data-capa="misto"></div>
             <span class="area__numero">04</span>
@@ -225,13 +226,15 @@
       <p class="ilustracoes__vazio" hidden>[Adicione as artes em js/ilustracoes.js]</p>
     </section>
 
+    <!-- TRABALHOS MISTOS · DESATIVADO por enquanto. Para reativar: tire o "hidden" da vinheta preta e da seção abaixo,
+         do item "Trabalhos mistos" no menu e do cartão 04 em "Áreas de atuação" (e a classe areas__lista--3). -->
     <!-- VINHETA (divisória) · tema preto -->
-    <section class="letreiro" data-tema="preto" aria-hidden="true">
+    <section class="letreiro" data-tema="preto" aria-hidden="true" hidden>
       <div class="trilho"></div>
     </section>
 
     <!-- 08 · TRABALHOS MISTOS (categoria 'misto' em js/videos.js) -->
-    <section id="mistos" class="secao-video" aria-labelledby="mistos-titulo">
+    <section id="mistos" class="secao-video" aria-labelledby="mistos-titulo" hidden>
       <h2 id="mistos-titulo" class="secao__rotulo">Trabalhos mistos</h2>
       <ul class="videos__lista" data-categoria="misto">
       </ul>
